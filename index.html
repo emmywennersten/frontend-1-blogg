@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diskussionssida</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1 class="header-title">Diskussions-sida</h1>
+    </header>
+
+    <main class="main">
+
+        <!-- New post -->
+        <section class="input-container">
+            <h2 class="section-title">Skapa nytt inlägg</h2>
+
+            <form id="postForm" class="input-form">
+                <div class="input-group">
+                    <label for="title" class="input-label">Titel</label>
+                    <input type="text" id="title" class="input-field" placeholder="Titel" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="author" class="input-label">Författare</label>
+                    <input type="text" id="author" class="input-field" placeholder="Författare" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="content" class="input-label">Inlägg</label>
+                    <textarea id="content" class="input-field textarea" placeholder="Skriv ditt inlägg här..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-submit">Publicera</button>
+            </form>
+        </section>
+
+        <!--Post section -->
+        <section class="posts-section">
+            <h2 class="section-title">Senaste inlägg</h2>
+            <div id="postContainer" class="post-container"></div>
+        </section>
+
+        <template id="postTemplate">
+            <div class="post">
+              <h3 class="post-title"></h3>
+              <small class="post-info"></small>
+              <p class="post-content"></p>
+              <button class="deleteBtn btn">Ta bort</button>
+          
+              <div class="likes">
+                <button class="likeBtn btn-like">👍 <span>0</span></button>
+                <button class="dislikeBtn btn-dislike">👎 <span>0</span></button>
+              </div>
+          
+              <!-- Comment Section -->
+              <div class="comments">
+                <h4>Kommentarer:</h4>
+              </div>
+              <form class="commentForm">
+                <input type="text" placeholder="Skriv en kommentar..." required>
+                <button type="submit" class="btn btn-comment">Kommentera</button>
+              </form>
+            </div>
+          </template>
+          
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Bloggplattform</p>
+    </footer>
+
+</body>
+</html>

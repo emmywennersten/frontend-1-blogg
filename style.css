@@ -1,0 +1,246 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #333;
+}
+
+
+.header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 4px solid #8D9F87;
+}
+
+.header-title {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    color: #8D9F87;
+    margin: 3%;
+}
+
+
+.main {
+    max-width: 800px;
+    margin: auto;
+    padding: 1rem;
+}
+
+/* SEKTIONSTITLAR */
+.section-title {
+    border-bottom: 2px solid #888;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+    color: #444;
+}
+
+/* FORMULÄR FÖR NYA INLÄGG  */
+.input-container {
+    max-width: 500px;
+    margin: 0 auto 2rem;
+    background: #fff;
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.input-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group {
+    margin-bottom: 1.2rem;
+    
+}
+
+.input-label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+    color: #444;
+    
+}
+
+.input-field {
+    width: 95%;
+    padding: 0.9rem;
+    border: 1.5px solid #8A9B87;
+    border-radius: 4px;
+    background-color: #fff;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.input-field:focus, 
+.comment-input:focus {
+    border-color: #888;
+    box-shadow: 0 0 8px rgba(138,155,135,0.6);
+    outline: none;
+}
+
+.textarea {
+    resize: vertical;
+}
+
+/* KNAPPAR */
+.btn {
+    background: #8D9F87;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #888;
+    color: #333;
+
+}
+
+.btn-submit {
+    align-self: flex-end;
+}
+
+.deleteBtn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+}
+
+.deleteBtn:hover {
+    background-color: #a94444;
+}
+ .btn-comment {
+    align-self: flex-end;
+    
+ }
+
+
+/*  INLÄGG */
+.posts-section {
+    margin-top: 3rem;
+}
+
+.post-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.post {
+    width: 100%;
+    max-width: 500px;
+    background: #fff;
+    padding: 3rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.post-title {
+    margin: 0 0 0.3rem 0;
+    font-size: 1.4rem;
+    color: #333;
+}
+
+.post-info {
+    color: #888;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.post-content {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+/* KOMMENTARER */
+.comments {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ddd;
+}
+
+.comments-title {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 0.5rem;
+}
+
+.commentForm {
+    display:flex;
+    flex-direction: column;
+}
+.comment-input {
+    width: 100%;
+    padding: 0.7rem;
+    margin-bottom: 0.8rem;
+    border: 1.5px solid #8A9B87;
+    border-radius: 4px;
+    font-size: 1rem;
+
+}
+
+.commentForm .btn-comment {
+    background-color: #8D9F87;
+    font-size: 0.9rem;
+    padding: 0.6rem 1rem;
+    margin-top: 0.5rem;
+}
+
+.commentForm .btn-comment:hover {
+    background-color: #888;
+}
+
+/*  LIKES/DISLIKES  */
+.likes {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.btn-like, .btn-dislike {
+    font-size: 0,5rem;
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 0.5rem 0.8rem;
+}
+
+.btn-like:hover, .btn-dislike:hover {
+    background-color: #e5e5e5;
+}
+
+
+.footer {
+    padding: 4rem;
+    background-color: #ffffff;
+    color: rgb(4, 4, 4);
+    border-top: 4px solid #8D9F87;
+    border-bottom: 4px solid #8D9F87;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+/* RESPONSIV DESIGN */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    .header-title {
+        font-size: 2.2rem;
+    }
+
+    .input-container, .post {
+        padding: 2rem;
+    }
+}
